@@ -9,3 +9,4 @@ database/*.db
 models/
 reports/cluster_members.csv
 prescriptions/
+docs/docs/
